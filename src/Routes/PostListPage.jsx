@@ -123,9 +123,9 @@ function PostListPage() {
       <div className="max-w-7xl mx-auto px-4 py-12">
         {/* Header Section */}
         <div className="text-center mb-12">
-          <h1 className="text-5xl md:text-6xl font-extrabold text-gray-900 mb-4">
+          <h1 className="text-5xl md:text-6xl font-extrabold text-gray-900 mb-4 tracking-tight">
             Our{" "}
-            <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-emerald-600 to-emerald-800 bg-clip-text text-transparent">
               Blog
             </span>
           </h1>
@@ -145,7 +145,7 @@ function PostListPage() {
                 placeholder="Search articles..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full px-6 py-4 pl-12 bg-white border-2 border-gray-200 rounded-lg focus:outline-none focus:border-blue-600 transition-colors text-gray-900 placeholder-gray-400"
+                className="w-full px-6 py-4 pl-12 bg-white border border-gray-200 rounded-full focus:outline-none focus:border-gray-900 transition-colors text-gray-900 placeholder-gray-400"
               />
               <svg
                 className="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400"
@@ -169,10 +169,10 @@ function PostListPage() {
               <button
                 key={category}
                 onClick={() => setSelectedCategory(category)}
-                className={`px-6 py-2 rounded-full font-semibold transition-all duration-200 ${
+                className={`px-6 py-2 rounded-full text-sm font-semibold transition-all duration-200 ${
                   selectedCategory === category
-                    ? "bg-blue-600 text-white shadow-lg"
-                    : "bg-white text-gray-700 border-2 border-gray-200 hover:border-blue-600 hover:text-blue-600"
+                    ? "bg-gray-900 text-white"
+                    : "bg-white text-gray-700 border border-gray-200 hover:border-gray-900 hover:text-gray-900"
                 }`}
               >
                 {category}
@@ -217,7 +217,7 @@ function PostListPage() {
                       <span>•</span>
                       <span>{post.readTime}</span>
                     </div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors line-clamp-2">
+                    <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-emerald-700 transition-colors line-clamp-2">
                       {post.title}
                     </h3>
                     <p className="text-gray-600 text-sm mb-4 line-clamp-3 leading-relaxed">
@@ -225,14 +225,14 @@ function PostListPage() {
                     </p>
                     <div className="flex items-center justify-between pt-4 border-t border-gray-100">
                       <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold">
+                        <div className="w-10 h-10 bg-gray-900 rounded-full flex items-center justify-center text-white font-bold">
                           {post.author.charAt(0)}
                         </div>
-                        <span className="text-gray-700 text-sm font-medium">
+                        <span className="text-gray-800 text-sm font-medium">
                           {post.author}
                         </span>
                       </div>
-                      <span className="text-blue-600 font-semibold text-sm group-hover:underline">
+                      <span className="text-emerald-700 font-semibold text-sm group-hover:underline">
                         Read →
                       </span>
                     </div>
@@ -255,7 +255,7 @@ function PostListPage() {
                 setSearchQuery("");
                 setSelectedCategory("All");
               }}
-              className="px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors"
+              className="px-6 py-3 bg-gray-900 text-white font-semibold rounded-full hover:bg-black transition-colors"
             >
               Clear Filters
             </button>
@@ -265,7 +265,7 @@ function PostListPage() {
         {/* Load More / Pagination */}
         {filteredPosts.length > 0 && (
           <div className="text-center">
-            <button className="px-8 py-4 bg-white border-2 border-gray-200 text-gray-700 font-semibold rounded-lg hover:border-blue-600 hover:text-blue-600 hover:bg-blue-50 transition-all duration-200">
+            <button className="px-8 py-3 bg-white border border-gray-200 text-gray-800 text-sm font-semibold rounded-full hover:border-gray-900 hover:text-gray-900 transition-all duration-200">
               Load More Articles
             </button>
           </div>

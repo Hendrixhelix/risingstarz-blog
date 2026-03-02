@@ -12,8 +12,8 @@ function LoginSection() {
     <div className="flex items-center gap-4">
       <SignedOut>
         <SignInButton mode="modal">
-          <button className="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">
-            Login
+          <button className="px-4 py-2 rounded-full border border-gray-300 text-sm font-medium text-gray-800 hover:bg-gray-100 transition">
+            Sign in
           </button>
         </SignInButton>
       </SignedOut>

@@ -63,9 +63,9 @@ function HomePage() {
       {/* Hero Section */}
       <section className="pt-24 pb-16 md:pt-32 md:pb-24">
         <div className="max-w-4xl mx-auto text-center px-4">
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-gray-900 mb-6 leading-tight">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-gray-900 mb-6 leading-tight tracking-tight">
             Welcome to{" "}
-            <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-emerald-600 to-emerald-800 bg-clip-text text-transparent">
               RisingBlog
             </span>
           </h1>
@@ -76,13 +76,13 @@ function HomePage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               to="/posts"
-              className="px-8 py-4 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
+              className="px-8 py-4 bg-emerald-600 text-white font-semibold rounded-full hover:bg-emerald-700 transition-all duration-200"
             >
               Explore Posts
             </Link>
             <Link
               to="/write"
-              className="px-8 py-4 bg-white text-blue-600 font-semibold rounded-lg border-2 border-blue-600 hover:bg-blue-50 transition-all duration-200"
+              className="px-8 py-4 bg-white text-emerald-700 font-semibold rounded-full border border-gray-300 hover:bg-gray-100 transition-all duration-200"
             >
               Write a Post
             </Link>
@@ -108,14 +108,14 @@ function HomePage() {
                 </div>
                 <div className="md:w-1/2 p-8 md:p-12 flex flex-col justify-center">
                   <div className="flex items-center gap-3 mb-4">
-                    <span className="px-3 py-1 bg-blue-100 text-blue-700 text-sm font-semibold rounded-full">
+                    <span className="px-3 py-1 bg-emerald-50 text-emerald-700 text-sm font-semibold rounded-full">
                       {featuredPost.category}
                     </span>
                     <span className="text-gray-500 text-sm">
                       {featuredPost.date}
                     </span>
                   </div>
-                  <h3 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4 group-hover:text-blue-600 transition-colors">
+                  <h3 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4 group-hover:text-emerald-700 transition-colors">
                     {featuredPost.title}
                   </h3>
                   <p className="text-gray-600 text-lg mb-6 leading-relaxed">
@@ -123,14 +123,14 @@ function HomePage() {
                   </p>
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white font-bold">
+                      <div className="w-10 h-10 bg-gray-900 rounded-full flex items-center justify-center text-white font-bold">
                         {featuredPost.author.charAt(0)}
                       </div>
                       <span className="text-gray-700 font-medium">
                         {featuredPost.author}
                       </span>
                     </div>
-                    <span className="text-blue-600 font-semibold group-hover:underline">
+                    <span className="text-emerald-700 font-semibold group-hover:underline">
                       Read more →
                     </span>
                   </div>
@@ -148,7 +148,7 @@ function HomePage() {
             <h2 className="text-3xl font-bold text-gray-900">Recent Posts</h2>
             <Link
               to="/posts"
-              className="text-blue-600 font-semibold hover:text-blue-700 hover:underline"
+              className="text-emerald-700 font-semibold hover:text-emerald-800 hover:underline"
             >
               View all →
             </Link>
@@ -169,7 +169,7 @@ function HomePage() {
                       </span>
                       <span className="text-gray-500 text-xs">{post.date}</span>
                     </div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors line-clamp-2">
+                    <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-emerald-700 transition-colors line-clamp-2">
                       {post.title}
                     </h3>
                     <p className="text-gray-600 text-sm mb-4 line-clamp-3">
@@ -177,7 +177,7 @@ function HomePage() {
                     </p>
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-2">
-                        <div className="w-8 h-8 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-white text-xs font-bold">
+                        <div className="w-8 h-8 bg-gray-900 rounded-full flex items-center justify-center text-white text-xs font-bold">
                           {post.author.charAt(0)}
                         </div>
                         <span className="text-gray-700 text-sm font-medium">
@@ -199,12 +199,12 @@ function HomePage() {
           <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">
             Browse by Category
           </h2>
-          <div className="flex flex-wrap justify-center gap-4">
+                <div className="flex flex-wrap justify-center gap-3">
             {categories.map((category) => (
               <Link
                 key={category}
                 to="/posts"
-                className="px-6 py-3 bg-white border-2 border-gray-200 text-gray-700 font-semibold rounded-lg hover:border-blue-600 hover:text-blue-600 hover:bg-blue-50 transition-all duration-200"
+                      className="px-5 py-2.5 bg-white border border-gray-200 text-gray-800 text-sm font-medium rounded-full hover:border-gray-900 hover:text-gray-900 transition-all duration-200"
               >
                 {category}
               </Link>
@@ -214,18 +214,18 @@ function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 px-4 bg-gradient-to-r from-blue-600 to-purple-600">
+      <section className="py-16 px-4 bg-white border-t border-b border-gray-200">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl font-bold text-white mb-4">
+          <h2 className="text-4xl font-bold text-gray-900 mb-4">
             Ready to Share Your Story?
           </h2>
-          <p className="text-xl text-blue-100 mb-8">
+          <p className="text-xl text-gray-600 mb-8">
             Join our community of writers and share your knowledge with the
             world
           </p>
           <Link
             to="/write"
-            className="inline-block px-8 py-4 bg-white text-blue-600 font-semibold rounded-lg hover:bg-gray-100 transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
+            className="inline-block px-8 py-3 bg-emerald-600 text-white font-semibold rounded-full hover:bg-emerald-700 transition-all duration-200"
           >
             Start Writing
           </Link>

@@ -6,9 +6,9 @@ function AboutPage() {
       <div className="max-w-4xl mx-auto px-4 py-16">
         {/* Header Section */}
         <div className="text-center mb-16">
-          <h1 className="text-5xl md:text-6xl font-extrabold text-gray-900 mb-6">
+          <h1 className="text-5xl md:text-6xl font-extrabold text-gray-900 mb-6 tracking-tight">
             About{" "}
-            <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-emerald-600 to-emerald-800 bg-clip-text text-transparent">
               RisingBlog
             </span>
           </h1>
@@ -45,10 +45,10 @@ function AboutPage() {
             What We Offer
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition-shadow">
-              <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+            <div className="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow">
+              <div className="w-12 h-12 bg-emerald-50 rounded-lg flex items-center justify-center mb-4">
                 <svg
-                  className="w-6 h-6 text-blue-600"
+                  className="w-6 h-6 text-emerald-700"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -149,27 +149,29 @@ function AboutPage() {
 
         {/* Values Section */}
         <section className="mb-16">
-          <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl shadow-lg p-8 md:p-12 text-white">
-            <h2 className="text-3xl font-bold mb-8 text-center">Our Values</h2>
+          <div className="bg-white border border-gray-200 rounded-2xl shadow-sm p-8 md:p-12">
+            <h2 className="text-3xl font-bold mb-8 text-center text-gray-900">
+              Our Values
+            </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="text-center">
                 <div className="text-4xl font-bold mb-2">💡</div>
                 <h3 className="text-xl font-semibold mb-2">Innovation</h3>
-                <p className="text-blue-100">
+                <p className="text-gray-600">
                   We embrace new technologies and creative solutions
                 </p>
               </div>
               <div className="text-center">
                 <div className="text-4xl font-bold mb-2">🤝</div>
                 <h3 className="text-xl font-semibold mb-2">Collaboration</h3>
-                <p className="text-blue-100">
+                <p className="text-gray-600">
                   We believe in the power of working together
                 </p>
               </div>
               <div className="text-center">
                 <div className="text-4xl font-bold mb-2">📚</div>
                 <h3 className="text-xl font-semibold mb-2">Learning</h3>
-                <p className="text-blue-100">
+                <p className="text-gray-600">
                   We're committed to continuous growth and education
                 </p>
               </div>
@@ -189,13 +191,13 @@ function AboutPage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 to="/write"
-                className="px-8 py-4 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
+                className="px-8 py-3 bg-emerald-600 text-white font-semibold rounded-full hover:bg-emerald-700 transition-all duration-200"
               >
                 Start Writing
               </Link>
               <Link
                 to="/posts"
-                className="px-8 py-4 bg-white text-blue-600 font-semibold rounded-lg border-2 border-blue-600 hover:bg-blue-50 transition-all duration-200"
+                className="px-8 py-3 bg-white text-gray-900 font-semibold rounded-full border border-gray-300 hover:bg-gray-100 transition-all duration-200"
               >
                 Browse Posts
               </Link>

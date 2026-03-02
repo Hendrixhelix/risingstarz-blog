@@ -11,6 +11,7 @@ import RegisterPage from "./Routes/RegisterPage.jsx";
 import SinglePostpage from "./Routes/SinglePostPage.jsx";
 import Write from "./Routes/Write.jsx";
 import AboutPage from "./Routes/AboutPage.jsx";
+import ContactPage from "./Routes/ContactPage.jsx";
 import MainLayout from "./layouts/MainLayout.jsx";
 
 // Import your Publishable Key
@@ -50,6 +51,10 @@ const router = createBrowserRouter([
       {
         path: "/about",
         element: <AboutPage />,
+      },
+      {
+        path: "/contact",
+        element: <ContactPage />,
       },
     ],
   },
